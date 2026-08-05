@@ -1,0 +1,30 @@
+Build (MSYS2 MinGW64):
+
+g++ main.cpp -std=c++17 -O2 -Wall -o CoastalHorizon.exe -lfreeglut -lopengl32 -lglu32
+./CoastalHorizon.exe
+
+Controls:
+D = day mode
+N = night mode
+A = auto day-night cycle
+R = toggle rain / storm-surge sequence
+T = toggle traffic on/off
+1 = traffic light RED (cars stop)
+2 = traffic light YELLOW (cars slow)
+3 = traffic light GREEN (cars move)
+B = toggle boats
+M = toggle people
+P = pause
+H = show/hide help panel
++ / - = animation speed
+Arrow Left / Right = shift traffic
+Arrow Up / Down = speed up / slow down
+Esc = exit
+
+Updates in this edition:
+- Hot-air balloons are now rainbow colored, fly lower near the beach/city edge, gently bob up and down, and show a visible burner flame.
+- Passenger ship upper white/whitish sections are darkened to ash/light-black tones.
+- The large passenger ship front dot/light has been removed and the mid-body gap is filled for a cleaner silhouette.
+- Traffic lights are drawn with a more realistic pole-and-head design.
+- Traffic can now be controlled manually using keys 1/2/3 for red, yellow and green.
+- Vehicles slow on yellow and stop at the signal on red.
